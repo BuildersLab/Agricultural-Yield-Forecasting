@@ -1,14 +1,14 @@
-# {{PROJECT_NAME}}
+# Agricultural Yield Forecasting
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Build](https://img.shields.io/badge/Build-Passing-brightgreen)
-![Dataset](https://img.shields.io/badge/Dataset-{{DATASET_NAME}}-orange)
+![Dataset](https://img.shields.io/badge/Dataset-Agriculture%20Dataset%20TBD-orange)
 ![LLM](https://img.shields.io/badge/LLM-Gemini%20API-purple)
 
-{{PROJECT_DESCRIPTION}}
+Build an explainable machine learning agricultural yield forecasting platform for GlobalGrain Foods that predicts crop yields across countries using climate and agronomic data, assists procurement planners through an interactive dashboard, and enables early sourcing decisions to reduce supply risk and costly spot-market exposure.
 
-Built by the BuildersLab team for {{COMPANY_NAME}}.
+Built by the BuildersLab team for Verdant Analytics.
 
 ---
 
@@ -22,7 +22,7 @@ Built by the BuildersLab team for {{COMPANY_NAME}}.
 
 ## Live demo
 
-[{{PROJECT_SLUG}}.replit.app](#) — public, no login required
+[Agricultural-Yield-Forecasting.replit.app](#) — public, no login required
 
 ---
 
@@ -30,21 +30,21 @@ Built by the BuildersLab team for {{COMPANY_NAME}}.
 
 | Name | Role |
 |---|---|
-| {{TEAM_LEAD}} | Project Lead: delivery, stakeholder framing, demo |
-| {{TEAM_DS}} | Data Science: EDA, feature engineering, modeling, explainability, documentation |
-| {{TEAM_MLE}} | ML Engineer: pipeline, API integration, Replit app |
+| Nafisat Ibrahim, Grace Diagone | Project Lead: delivery, stakeholder framing, demo |
+| Grace Diagone, Ephrem Kadja | Data Science: EDA, feature engineering, modeling, explainability, documentation |
+| Ephrem Kadja | ML Engineer: pipeline, API integration, Replit app |
 
 ---
 
 ## Quickstart
 
 ```bash
-git clone https://github.com/builderslab/{{PROJECT_SLUG}}.git
-cd {{PROJECT_SLUG}}
+git clone https://github.com/builderslab/Agricultural-Yield-Forecasting.git
+cd Agricultural-Yield-Forecasting
 make setup
 ```
 
-Download the dataset from {{DATASET_URL}} and place the files in `data/raw/`. See [docs/setup_guide.md](docs/setup_guide.md) for full instructions.
+Download the dataset from URL TBD and place the files in `data/raw/`. See [docs/setup_guide.md](docs/setup_guide.md) for full instructions.
 
 ```bash
 make data      # build features
@@ -58,7 +58,7 @@ make app       # launch dashboard
 ## Repo structure
 
 ```
-{{PROJECT_SLUG}}/
+Agricultural-Yield-Forecasting/
 ├── data/
 │   ├── raw/                  # original files, never edited, gitignored
 │   ├── processed/            # pipeline outputs, gitignored
@@ -100,7 +100,7 @@ make app       # launch dashboard
 
 | Metric | Value |
 |---|---|
-| {{PRIMARY_METRIC}} | TBD |
+| RMSE + R2, with MAPE reported per crop | TBD |
 | Recall at threshold | TBD |
 | Business impact | TBD |
 | False positive rate | TBD |
@@ -114,4 +114,4 @@ make app       # launch dashboard
 - [Setup Guide](docs/setup_guide.md)
 - [Workflow and PR conventions](docs/workflow.md)
 - [Decision log](docs/decisions.md)
-- [Notion workspace](#)
+- [Notion workspace](https://www.notion.so/builderslab/Agricultural-Yield-Predictor-360663a5d5d1807fa314dbfbf1af8646)

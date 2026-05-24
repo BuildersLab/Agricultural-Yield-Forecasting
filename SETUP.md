@@ -9,8 +9,8 @@ This is the official BuildersLab project template. Every new project starts here
 Run the init script once after cloning. It will ask you a series of questions and replace all placeholder text across every file automatically.
 
 ```bash
-git clone https://github.com/builderslab/builderslab-template.git {{PROJECT_SLUG}}
-cd {{PROJECT_SLUG}}
+git clone https://github.com/builderslab/builderslab-template.git Agricultural-Yield-Forecasting
+cd Agricultural-Yield-Forecasting
 python init_project.py
 ```
 
@@ -36,7 +36,7 @@ rm init_project.py
 rm SETUP.md
 git add -A
 git commit -m "initialise project from builderslab template"
-git remote set-url origin https://github.com/builderslab/{{PROJECT_SLUG}}.git
+git remote set-url origin https://github.com/builderslab/Agricultural-Yield-Forecasting.git
 git push origin main
 ```
 
@@ -48,18 +48,18 @@ If you prefer to customise manually, find and replace the following placeholders
 
 | Placeholder | Replace with | Example |
 |---|---|---|
-| `{{PROJECT_NAME}}` | Full project name | `CardGuard` |
-| `{{PROJECT_SLUG}}` | Lowercase repo name | `cardguard` |
-| `{{PROJECT_DESCRIPTION}}` | One-sentence description | `Real-time credit card fraud detection for NorthBay Bank` |
-| `{{COMPANY_NAME}}` | Fictional company name | `NorthBay Bank` |
-| `{{PERSONA}}` | Primary user persona | `Fraud analyst` |
-| `{{DATASET_NAME}}` | Dataset name | `Sparkov Credit Card Transactions` |
-| `{{DATASET_URL}}` | Dataset URL | `https://kaggle.com/datasets/...` |
-| `{{DURATION}}` | Project duration | `12 weeks` |
-| `{{PRIMARY_METRIC}}` | Primary ML metric | `PR-AUC` |
-| `{{TEAM_LEAD}}` | Project lead name or role | `Project Lead` |
-| `{{TEAM_DS}}` | Data Science name or role | `Data Science` |
-| `{{TEAM_MLE}}` | ML Engineer name or role | `ML Engineer` |
+| `Agricultural Yield Forecasting` | Full project name | `CardGuard` |
+| `Agricultural-Yield-Forecasting` | Lowercase repo name | `cardguard` |
+| `Build an explainable machine learning agricultural yield forecasting platform for GlobalGrain Foods that predicts crop yields across countries using climate and agronomic data, assists procurement planners through an interactive dashboard, and enables early sourcing decisions to reduce supply risk and costly spot-market exposure.` | One-sentence description | `Real-time credit card fraud detection for NorthBay Bank` |
+| `Verdant Analytics` | Fictional company name | `NorthBay Bank` |
+| `Crop Analyst` | Primary user persona | `Fraud analyst` |
+| `Agriculture Dataset TBD` | Dataset name | `Sparkov Credit Card Transactions` |
+| `URL TBD` | Dataset URL | `https://kaggle.com/datasets/...` |
+| `16 weeks` | Project duration | `12 weeks` |
+| `RMSE + R2, with MAPE reported per crop` | Primary ML metric | `PR-AUC` |
+| `Nafisat Ibrahim, Grace Diagone` | Project lead name or role | `Project Lead` |
+| `Grace Diagone, Ephrem Kadja` | Data Science name or role | `Data Science` |
+| `Ephrem Kadja` | ML Engineer name or role | `ML Engineer` |
 
 ---
 

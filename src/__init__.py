@@ -1,1 +1,1 @@
-"""{{PROJECT_NAME}}: {{PROJECT_DESCRIPTION}}"""
+"""Agricultural Yield Forecasting: Build an explainable machine learning agricultural yield forecasting platform for GlobalGrain Foods that predicts crop yields across countries using climate and agronomic data, assists procurement planners through an interactive dashboard, and enables early sourcing decisions to reduce supply risk and costly spot-market exposure."""

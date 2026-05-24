@@ -1,9 +1,9 @@
-# Data Card: {{DATASET_NAME}}
+# Data Card: Agriculture Dataset TBD
 
 ## Source
 
-- **Name:** {{DATASET_NAME}}
-- **URL:** {{DATASET_URL}}
+- **Name:** Agriculture Dataset TBD
+- **URL:** URL TBD
 - **License:** TODO
 - **Coverage:** TODO (date range, geography, population)
 

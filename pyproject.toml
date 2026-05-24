@@ -1,7 +1,7 @@
 [project]
-name = "{{PROJECT_SLUG}}"
+name = "Agricultural-Yield-Forecasting"
 version = "0.1.0"
-description = "{{PROJECT_DESCRIPTION}}"
+description = "Build an explainable machine learning agricultural yield forecasting platform for GlobalGrain Foods that predicts crop yields across countries using climate and agronomic data, assists procurement planners through an interactive dashboard, and enables early sourcing decisions to reduce supply risk and costly spot-market exposure."
 requires-python = ">=3.11"
 dependencies = [
     "pandas>=2.0",
