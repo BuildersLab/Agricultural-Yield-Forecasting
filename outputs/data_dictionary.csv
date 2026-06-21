@@ -1,0 +1,16 @@
+Column,Dtype,Non-Null,Null,Unique,Sample,Description
+Domain Code,str,13122,0,1,QCL,Short FAOSTAT domain code (e.g. QCL = Crops and Livestock Products)
+Domain,str,13122,0,1,Crops and livestock products,Full name of the FAOSTAT domain
+Area Code (M49),int64,13122,0,15,204,UN M49 numeric code identifying the country or territory
+Area,str,13122,0,15,Benin,Name of the country or territory
+Element Code,int64,13122,0,1,5412,Numeric code for the measurement type (5412 = Yield)
+Element,str,13122,0,1,Yield,Type of measurement — all rows in this dataset are Yield
+Item Code (CPC),float64,13122,0,20,1520.01,CPC (Central Product Classification) numeric code for the crop
+Item,str,13122,0,20,"Cassava, fresh",Name of the crop or livestock product
+Year Code,int64,13122,0,64,1961,Numeric year code — identical to Year in this dataset
+Year,int64,13122,0,64,1961,Calendar year of the observation
+Unit,str,13122,0,1,kg/ha,Unit of measurement (kg/ha for yield)
+Value,float64,13122,0,9339,3783.8,Observed yield value in the stated unit
+Flag,str,13122,0,3,E,Single-letter code indicating data quality or source
+Flag Description,str,13122,0,3,Estimated value,"Human-readable label for the flag (e.g. Official figure, Estimated value)"
+Note,float64,0,13122,0,,Additional notes — entirely null in this dataset
