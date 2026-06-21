@@ -1,0 +1,13 @@
+Column,Dtype,Non-Null,Null,Unique,Sample,Description
+Area,str,660,0,15,Senegal,Country name
+Year,int64,660,0,44,1981,Calendar year of the observation
+ALLSKY_SFC_PAR_TOT,float64,660,0,249,-999.0,All Sky Surface Photosynthetically Active Radiation Total (W/m^2)
+ALLSKY_SFC_SW_DWN,float64,660,0,414,-999.0,All Sky Surface Shortwave Downward Irradiance (kW-hr/m^2/day)
+PRECTOTCORR,float64,660,0,399,1.79,Precipitation Corrected (mm/day)
+PS,float64,660,0,193,100.52,Surface Pressure (kPa)
+RH2M,float64,660,0,623,40.26,Relative Humidity at 2 Meters (%)
+T2M,float64,660,0,375,28.59,Temperature at 2 Meters (°C)
+T2M_MAX,float64,660,0,477,44.18,Temperature at 2 Meters Maximum (°C)
+T2M_MIN,float64,660,0,484,14.47,Temperature at 2 Meters Minimum (°C)
+TS,float64,660,0,382,29.69,Earth Skin Temperature (°C)
+WS2M,float64,660,0,189,2.69,Wind Speed at 2 Meters (m/s)
